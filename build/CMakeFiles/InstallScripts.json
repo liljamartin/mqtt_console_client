@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lilja/dev/mqtt_console_client/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
